@@ -7,6 +7,3 @@ Linked lists for managing scanned files or threat signatures
 Manual memory management (malloc/free)
 System-level file handling in C
 
-Build & run:
-gcc Antivirus_C.c -o antivirus
-./antivirus
